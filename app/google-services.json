@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "675647464634",
+    "firebase_url": "https://realtime-pose-detection-default-rtdb.firebaseio.com",
+    "project_id": "realtime-pose-detection",
+    "storage_bucket": "realtime-pose-detection.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675647464634:android:345dd868f8df762d928e83",
+        "android_client_info": {
+          "package_name": "com.example.realtime_pose_detection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_0DXhC-aV43ajsiHDGnlaU-e3Tef1SsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
